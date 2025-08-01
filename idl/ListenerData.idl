@@ -1,0 +1,10 @@
+module ListenerData
+{
+   struct Msg
+   {
+      long userID;     // User ID
+      string message;  // message
+      long seq;        //sequence NO
+   };
+   #pragma keylist Msg userID
+};
